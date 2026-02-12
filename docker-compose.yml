@@ -4,7 +4,7 @@ services:
   car-rental-app:
     build: .
     ports:
-      - "8080:8080"
+      - "8089:8080"
     container_name: car-rental-go
     environment:
       - TZ=UTC

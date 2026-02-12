@@ -1,0 +1,33 @@
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go
+*.o
+*.a
+*.so
+.DS_Store
+bin/
+dist/
+*.exe
+*.exe~
+
+# Node modules (if adding Node.js later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Docker
+.dockerignore
+
+# OS
+Thumbs.db
+.env.local
+.env.*.local
+
+# Build output
+car-rental

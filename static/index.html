@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveHub - Car Rental Service</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">🚗 DriveHub</div>
+            <ul class="nav-menu">
+                <li><a href="#" data-page="home" class="nav-link active">Home</a></li>
+                <li><a href="#" data-page="cars" class="nav-link">Cars</a></li>
+                <li><a href="#" data-page="about" class="nav-link">About</a></li>
+                <li><a href="#" data-page="contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home-page" class="page-section active">
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Find Your Perfect Rental Car</h1>
+                <p>Affordable, reliable, and convenient car rentals for every journey</p>
+                <button class="cta-button" onclick="navigateTo('cars')">Browse Cars</button>
+            </div>
+        </header>
+        
+        <section class="features-section container">
+            <h2>Why Choose DriveHub?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Booking</h3>
+                    <p>Book your car in just minutes with our easy-to-use platform</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive rates that fit your budget</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Trusted</h3>
+                    <p>Your safety and security are our top priority</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚗</div>
+                    <h3>Wide Selection</h3>
+                    <p>Choose from our diverse fleet of quality vehicles</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Cars Page -->
+    <div id="cars-page" class="page-section">
+        <main class="container">
+            <section id="cars" class="cars-section">
+                <h2>Available Cars</h2>
+                <div class="filter-bar">
+                    <input type="text" id="searchInput" placeholder="Search by model or owner...">
+                    <select id="typeFilter">
+                        <option value="">All Types</option>
+                        <option value="Sedan">Sedan</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Hatchback">Hatchback</option>
+                    </select>
+                </div>
+                <div id="carsGrid" class="cars-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- About Page -->
+    <div id="about-page" class="page-section">
+        <main class="container">
+            <section class="about-section">
+                <h1>About DriveHub</h1>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Your Trusted Car Rental Partner</h2>
+                        <p>DriveHub is a leading car rental service dedicated to providing exceptional vehicles and outstanding customer service since 2020.</p>
+                        
+                        <h3>Our Mission</h3>
+                        <p>To make car rental accessible, affordable, and hassle-free for everyone. We believe that renting a car should be simple, transparent, and tailored to your needs.</p>
+                        
+                        <h3>Our Values</h3>
+                        <ul class="values-list">
+                            <li><strong>Reliability:</strong> Our vehicles are well-maintained and regularly serviced</li>
+                            <li><strong>Transparency:</strong> No hidden fees, clear pricing from the start</li>
+                            <li><strong>Customer First:</strong> Your satisfaction is our priority</li>
+                            <li><strong>Innovation:</strong> We continuously improve our services</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Vehicles in Fleet</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10K+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>Customer Support</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Locations</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact-page" class="page-section">
+        <main class="container">
+            <section class="contact-section">
+                <h1>Contact Us</h1>
+                <div class="contact-content">
+                    <div class="contact-form">
+                        <h2>Send us a Message</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <div class="info-item">
+                            <h3>📍 Address</h3>
+                            <p>123 Rental Street<br>New York, NY 10001<br>USA</p>
+                        </div>
+                        <div class="info-item">
+                            <h3>📞 Phone</h3>
+                            <p><a href="tel:+1-800-DRIVEHUB">+1 (800) 374-8342</a></p>
+                        </div>
+                        <div class="info-item">
+                            <h3>📧 Email</h3>
+                            <p><a href="mailto:support@drivehub.com">support@drivehub.com</a></p>
+                        </div>
+                        <div class="info-item">
+                            <h3>🕐 Hours</h3>
+                            <p>Monday - Friday: 8:00 AM - 8:00 PM<br>Saturday: 9:00 AM - 6:00 PM<br>Sunday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DriveHub</h3>
+                    <p>Your trusted car rental partner for every journey</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" data-page="home" class="footer-link">Home</a></li>
+                        <li><a href="#" data-page="cars" class="footer-link">Cars</a></li>
+                        <li><a href="#" data-page="about" class="footer-link">About</a></li>
+                        <li><a href="#" data-page="contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DriveHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

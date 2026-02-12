@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  car-rental-app:
+    build: .
+    ports:
+      - "8080:8080"
+    container_name: car-rental-go
+    environment:
+      - TZ=UTC
+    restart: unless-stopped
+    volumes:
+      - ./static:/app/static
